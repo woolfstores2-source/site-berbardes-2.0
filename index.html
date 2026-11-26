@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102747">
+  <meta name="description" content="Conheça a Escola Estadual Presidente Arthur da Silva Bernardes, sua história e espaços em Cerquilho, São Paulo.">
+  <title>EE Presidente Arthur da Silva Bernardes | Cerquilho</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #102747;
+      --navy-deep: #0a1c35;
+      --blue: #1d5a91;
+      --blue-soft: #eaf1f7;
+      --yellow: #f0c64d;
+      --ink: #17283b;
+      --muted: #647286;
+      --paper: #fbfaf6;
+      --white: #fff;
+      --line: #e4e6e8;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: "Segoe UI", Arial, sans-serif;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 88px;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.65;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--yellow);
+      outline-offset: 4px;
+    }
+
+    .skip-link {
+      position: absolute;
+      z-index: 10;
+      top: 8px;
+      left: 8px;
+      padding: 10px 14px;
+      transform: translateY(-160%);
+      background: var(--white);
+      color: var(--navy);
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    .container {
+      width: min(1120px, calc(100% - 48px));
+      margin-inline: auto;
+    }
+
+    .site-header {
+      position: sticky;
+      z-index: 5;
+      top: 0;
+      border-bottom: 1px solid rgb(16 39 71 / 8%);
+      background: rgb(251 250 246 / 95%);
+      backdrop-filter: blur(12px);
+    }
+
+    .header-inner {
+      display: flex;
+      min-height: 78px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 42px;
+      height: 42px;
+      flex: 0 0 42px;
+      place-items: center;
+      border: 1px solid rgb(240 198 77 / 70%);
+      border-radius: 50%;
+      background: var(--navy);
+      color: var(--yellow);
+      font-family: var(--serif);
+      font-size: 19px;
+      font-weight: 700;
+    }
+
+    .brand-name {
+      max-width: 255px;
+      color: var(--navy);
+      font-size: 12px;
+      font-weight: 750;
+      letter-spacing: .045em;
+      line-height: 1.35;
+      text-transform: uppercase;
+    }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: clamp(16px, 2.5vw, 34px);
+    }
+
+    .main-nav a {
+      color: #435267;
+      font-size: 13px;
+      font-weight: 650;
+      text-decoration: none;
+      transition: color .2s ease;
+    }
+
+    .main-nav a:hover {
+      color: var(--blue);
+    }
+
+    .main-nav .nav-contact {
+      padding: 10px 17px;
+      border-radius: 3px;
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .main-nav .nav-contact:hover {
+      background: var(--blue);
+      color: var(--white);
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 74px 0 78px;
+      background:
+        radial-gradient(ellipse at 2% 100%, rgb(240 198 77 / 17%), transparent 29%),
+        var(--paper);
+    }
+
+    .hero::after {
+      position: absolute;
+      right: -100px;
+      bottom: -180px;
+      width: 460px;
+      height: 460px;
+      border: 1px solid rgb(29 90 145 / 10%);
+      border-radius: 50%;
+      content: "";
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      align-items: center;
+      gap: clamp(42px, 7vw, 92px);
+      grid-template-columns: 1fr 1.02fr;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 19px;
+      color: var(--blue);
+      font-size: 11px;
+      font-weight: 750;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      width: 27px;
+      height: 2px;
+      background: var(--yellow);
+      content: "";
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    h1,
+    h2 {
+      font-family: var(--serif);
+      font-weight: 500;
+    }
+
+    h1 {
+      max-width: 580px;
+      margin-bottom: 21px;
+      color: var(--navy);
+      font-size: clamp(42px, 5.3vw, 68px);
+      letter-spacing: -.045em;
+      line-height: 1.04;
+    }
+
+    h1 span {
+      color: var(--blue);
+      font-style: italic;
+    }
+
+    .hero-copy {
+      max-width: 470px;
+      margin-bottom: 29px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .button {
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 0 20px;
+      border: 1px solid var(--navy);
+      border-radius: 3px;
+      background: var(--navy);
+      color: var(--white);
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background .2s ease, transform .2s ease;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      background: var(--blue);
+    }
+
+    .button-arrow {
+      color: var(--yellow);
+      font-size: 19px;
+      line-height: 1;
+    }
+
+    .hero-photo {
+      position: relative;
+      min-height: 435px;
+    }
+
+    .hero-photo::before {
+      position: absolute;
+      z-index: -1;
+      top: 18px;
+      right: -18px;
+      bottom: -18px;
+      left: 18px;
+      border: 1px solid var(--yellow);
+      content: "";
+    }
+
+    .hero-photo img {
+      width: 100%;
+      height: 435px;
+      object-fit: cover;
+      object-position: 54% 46%;
+    }
+
+    .photo-caption {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      max-width: 250px;
+      padding: 14px 18px;
+      background: var(--navy);
+      color: var(--white);
+      font-size: 12px;
+      line-height: 1.45;
+    }
+
+    .photo-caption strong {
+      display: block;
+      color: var(--yellow);
+      font-size: 11px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .facts {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .facts-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .fact {
+      display: flex;
+      min-height: 113px;
+      align-items: center;
+      gap: 16px;
+      padding: 22px 30px;
+      border-right: 1px solid rgb(255 255 255 / 15%);
+    }
+
+    .fact:first-child {
+      padding-left: 0;
+    }
+
+    .fact:last-child {
+      border: 0;
+    }
+
+    .fact-icon {
+      display: grid;
+      width: 42px;
+      height: 42px;
+      flex: 0 0 42px;
+      place-items: center;
+      border: 1px solid rgb(240 198 77 / 70%);
+      border-radius: 50%;
+      color: var(--yellow);
+      font-family: var(--serif);
+      font-size: 20px;
+    }
+
+    .fact-label {
+      display: block;
+      color: #b6c4d4;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .fact-value {
+      display: block;
+      margin-top: 3px;
+      font-size: 14px;
+      font-weight: 650;
+    }
+
+    .section {
+      padding: 100px 0;
+    }
+
+    .section-heading {
+      max-width: 610px;
+      margin-bottom: 46px;
+    }
+
+    .section-heading h2 {
+      margin-bottom: 15px;
+      color: var(--navy);
+      font-size: clamp(34px, 4vw, 48px);
+      letter-spacing: -.035em;
+      line-height: 1.12;
+    }
+
+    .section-heading p:last-child {
+      margin-bottom: 0;
+      color: var(--muted);
+    }
+
+    .history {
+      background: var(--white);
+    }
+
+    .history-grid {
+      display: grid;
+      align-items: start;
+      gap: 70px;
+      grid-template-columns: .82fr 1.18fr;
+    }
+
+    .history-intro {
+      position: sticky;
+      top: 120px;
+    }
+
+    .history-intro .section-heading {
+      margin-bottom: 25px;
+    }
+
+    .history-note {
+      max-width: 340px;
+      padding: 17px 19px;
+      border-left: 3px solid var(--yellow);
+      background: var(--paper);
+      color: #566579;
+      font-size: 13px;
+    }
+
+    .timeline {
+      position: relative;
+      display: grid;
+      gap: 0;
+    }
+
+    .timeline::before {
+      position: absolute;
+      top: 11px;
+      bottom: 16px;
+      left: 7px;
+      width: 1px;
+      background: #d7dfe7;
+      content: "";
+    }
+
+    .timeline-item {
+      position: relative;
+      padding: 0 0 30px 34px;
+    }
+
+    .timeline-item:last-child {
+      padding-bottom: 0;
+    }
+
+    .timeline-item::before {
+      position: absolute;
+      top: 6px;
+      left: 2px;
+      width: 11px;
+      height: 11px;
+      border: 2px solid var(--blue);
+      border-radius: 50%;
+      background: var(--white);
+      content: "";
+    }
+
+    .timeline-year {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--blue);
+      font-family: var(--serif);
+      font-size: 24px;
+      line-height: 1.2;
+    }
+
+    .timeline-item h3 {
+      margin-bottom: 4px;
+      color: var(--navy);
+      font-size: 15px;
+    }
+
+    .timeline-item p {
+      max-width: 470px;
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .learning {
+      background: var(--blue-soft);
+    }
+
+    .learning-grid {
+      display: grid;
+      align-items: center;
+      gap: clamp(40px, 7vw, 90px);
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .learning-photo {
+      height: 445px;
+      object-fit: cover;
+      object-position: center 58%;
+    }
+
+    .learning .section-heading {
+      margin-bottom: 24px;
+    }
+
+    .periods {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 25px 0 17px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .periods li {
+      padding: 8px 13px;
+      border: 1px solid #c8d6e3;
+      border-radius: 2px;
+      background: rgb(255 255 255 / 70%);
+      color: var(--navy);
+      font-size: 12px;
+      font-weight: 650;
+    }
+
+    .historical-note {
+      margin: 0;
+      color: #637287;
+      font-size: 12px;
+    }
+
+    .gallery {
+      background: var(--paper);
+    }
+
+    .gallery .section-heading {
+      margin-inline: auto;
+      text-align: center;
+    }
+
+    .gallery .eyebrow {
+      justify-content: center;
+    }
+
+    .gallery-grid {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: 1.15fr .85fr 1fr;
+      grid-template-rows: 220px 220px;
+    }
+
+    .gallery-card {
+      position: relative;
+      overflow: hidden;
+      min-width: 0;
+      background: var(--navy);
+    }
+
+    .gallery-card:first-child {
+      grid-row: span 2;
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .45s ease;
+    }
+
+    .gallery-card:hover img {
+      transform: scale(1.035);
+    }
+
+    .gallery-card figcaption {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      padding: 34px 18px 15px;
+      background: linear-gradient(transparent, rgb(5 20 39 / 82%));
+      color: var(--white);
+      font-size: 13px;
+      font-weight: 650;
+    }
+
+    .contact {
+      padding: 78px 0;
+      background: var(--navy-deep);
+      color: var(--white);
+    }
+
+    .contact-grid {
+      display: grid;
+      align-items: center;
+      gap: 50px;
+      grid-template-columns: .9fr 1.1fr;
+    }
+
+    .contact .eyebrow {
+      color: var(--yellow);
+    }
+
+    .contact h2 {
+      margin-bottom: 13px;
+      font-size: clamp(34px, 4vw, 46px);
+      letter-spacing: -.035em;
+      line-height: 1.1;
+    }
+
+    .contact-intro {
+      max-width: 400px;
+      margin-bottom: 0;
+      color: #b6c4d4;
+      font-size: 14px;
+    }
+
+    .contact-details {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .contact-detail {
+      padding-top: 14px;
+      border-top: 1px solid rgb(255 255 255 / 20%);
+    }
+
+    .contact-detail span {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--yellow);
+      font-size: 10px;
+      font-weight: 750;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .contact-detail address,
+    .contact-detail a,
+    .contact-detail p {
+      margin: 0;
+      color: var(--white);
+      font-size: 13px;
+      font-style: normal;
+      text-decoration: none;
+    }
+
+    .contact-detail a:hover {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .site-footer {
+      padding: 20px 0;
+      background: #07162b;
+      color: #9baabd;
+      font-size: 11px;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .site-footer p {
+      margin: 0;
+    }
+
+    @media (max-width: 800px) {
+      .hero {
+        padding: 58px 0 66px;
+      }
+
+      .hero-grid {
+        gap: 38px;
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .hero-photo,
+      .hero-photo img {
+        min-height: 370px;
+        height: 370px;
+      }
+
+      .fact {
+        gap: 11px;
+        padding-inline: 16px;
+      }
+
+      .fact:first-child {
+        padding-left: 0;
+      }
+
+      .history-grid {
+        gap: 40px;
+        grid-template-columns: .9fr 1.1fr;
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 260px 190px 190px;
+      }
+
+      .gallery-card:first-child {
+        grid-row: auto;
+        grid-column: span 2;
+      }
+    }
+
+    @media (max-width: 600px) {
+      html {
+        scroll-padding-top: 68px;
+      }
+
+      .container {
+        width: min(100% - 36px, 440px);
+      }
+
+      .header-inner {
+        min-height: 68px;
+        flex-wrap: wrap;
+        gap: 0;
+      }
+
+      .brand-mark {
+        width: 36px;
+        height: 36px;
+        flex-basis: 36px;
+        font-size: 16px;
+      }
+
+      .brand-name {
+        max-width: 205px;
+        font-size: 10px;
+      }
+
+      .main-nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+        padding: 0 0 11px;
+      }
+
+      .main-nav a {
+        font-size: 11px;
+      }
+
+      .main-nav .nav-contact {
+        padding: 7px 10px;
+      }
+
+      .hero {
+        padding: 49px 0 55px;
+      }
+
+      .hero-grid {
+        gap: 37px;
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        max-width: 440px;
+        font-size: clamp(43px, 13vw, 58px);
+      }
+
+      .hero-copy {
+        font-size: 15px;
+      }
+
+      .hero-photo,
+      .hero-photo img {
+        min-height: 330px;
+        height: 330px;
+      }
+
+      .hero-photo::before {
+        right: -10px;
+        bottom: -10px;
+        left: 10px;
+      }
+
+      .facts-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .fact,
+      .fact:first-child {
+        min-height: 82px;
+        padding: 13px 0;
+        border-right: 0;
+        border-bottom: 1px solid rgb(255 255 255 / 15%);
+      }
+
+      .fact:last-child {
+        border-bottom: 0;
+      }
+
+      .section {
+        padding: 72px 0;
+      }
+
+      .section-heading {
+        margin-bottom: 32px;
+      }
+
+      .history-grid,
+      .learning-grid,
+      .contact-grid {
+        gap: 36px;
+        grid-template-columns: 1fr;
+      }
+
+      .history-intro {
+        position: static;
+      }
+
+      .learning-photo {
+        height: 330px;
+      }
+
+      .gallery-grid {
+        gap: 12px;
+        grid-template-rows: 240px 160px 160px;
+      }
+
+      .gallery-card figcaption {
+        padding: 30px 12px 12px;
+        font-size: 12px;
+      }
+
+      .contact {
+        padding: 65px 0;
+      }
+
+      .contact-details {
+        gap: 18px 12px;
+      }
+
+      .footer-inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Escola Estadual Presidente Arthur da Silva Bernardes, início">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-name">EE Presidente Arthur<br>da Silva Bernardes</span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#historia">Nossa história</a>
+        <a href="#ensino">Ensino</a>
+        <a href="#galeria">Galeria</a>
+        <a class="nav-contact" href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Educação pública em Cerquilho</p>
+          <h1 id="hero-title">Uma história que inspira <span>futuros.</span></h1>
+          <p class="hero-copy">
+            Desde 1958, a Escola Estadual Presidente Arthur da Silva Bernardes faz parte da trajetória de Cerquilho e da formação de gerações de estudantes.
+          </p>
+          <a class="button" href="#historia">
+            Conheça nossa história
+            <span class="button-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="hero-photo">
+          <img src="imgs/fachada.jpeg" alt="Vista do pátio e do prédio da Escola Estadual Presidente Arthur da Silva Bernardes">
+          <div class="photo-caption">
+            <strong>Há gerações em Cerquilho</strong>
+            Uma escola que faz parte da história da cidade.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="facts" aria-label="Informações da escola">
+      <div class="container facts-grid">
+        <div class="fact">
+          <span class="fact-icon" aria-hidden="true">’58</span>
+          <div>
+            <span class="fact-label">Fundação</span>
+            <span class="fact-value">28 de novembro de 1958</span>
+          </div>
+        </div>
+        <div class="fact">
+          <span class="fact-icon" aria-hidden="true">⌖</span>
+          <div>
+            <span class="fact-label">Onde estamos</span>
+            <span class="fact-value">Cerquilho · São Paulo</span>
+          </div>
+        </div>
+        <div class="fact">
+          <span class="fact-icon" aria-hidden="true">◎</span>
+          <div>
+            <span class="fact-label">Rede de ensino</span>
+            <span class="fact-value">Pública estadual</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section history" id="historia" aria-labelledby="history-title">
+      <div class="container history-grid">
+        <div class="history-intro">
+          <div class="section-heading">
+            <p class="eyebrow">Nossa trajetória</p>
+            <h2 id="history-title">Uma história construída ao longo do tempo.</h2>
+            <p>Uma presença importante na educação de Cerquilho, acompanhando as transformações da cidade e de sua comunidade.</p>
+          </div>
+          <p class="history-note">Cada mudança de nome e etapa representa um capítulo da trajetória da escola e de seu compromisso com a educação.</p>
+        </div>
+        <div class="timeline" aria-label="Linha do tempo da escola">
+          <article class="timeline-item">
+            <span class="timeline-year">1958</span>
+            <h3>Nasce o Ginásio Estadual de Cerquilho</h3>
+            <p>A instituição é criada em 28 de novembro, dando início à sua história na cidade.</p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-year">1959</span>
+            <h3>Nova denominação e instalação oficial</h3>
+            <p>Recebe o nome de Ginásio Estadual Governador Jânio Quadros e é instalado oficialmente em 7 de março.</p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-year">1963</span>
+            <h3>Homenagem a Arthur da Silva Bernardes</h3>
+            <p>Passa a se chamar Ginásio Estadual Presidente Arthur da Silva Bernardes.</p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-year">1970</span>
+            <h3>Transformação em Escola Estadual</h3>
+            <p>A instituição passa a integrar a rede como Escola Estadual.</p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-year">1999</span>
+            <h3>Nome que permanece</h3>
+            <p>Recebe a denominação Escola Estadual Presidente Arthur da Silva Bernardes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section learning" id="ensino" aria-labelledby="learning-title">
+      <div class="container learning-grid">
+        <img class="learning-photo" src="imgs/sala.jpeg" alt="Sala de aula da escola, com carteiras e cadeiras azuis" loading="lazy">
+        <div>
+          <div class="section-heading">
+            <p class="eyebrow">Ensino e formação</p>
+            <h2 id="learning-title">Aprender, crescer e construir caminhos.</h2>
+            <p>A escola tem como propósito contribuir para o desenvolvimento intelectual, social e pessoal dos estudantes, formando cidadãos críticos e responsáveis.</p>
+          </div>
+          <h3>Períodos registrados</h3>
+          <ul class="periods" aria-label="Períodos de funcionamento registrados">
+            <li>Manhã</li>
+            <li>Tarde</li>
+            <li>Noite</li>
+          </ul>
+          <p class="historical-note">Os períodos e informações de ensino acima constam em registros históricos. Consulte a escola para confirmar a oferta e os horários atuais.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery" id="galeria" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Um pouco da escola</p>
+          <h2 id="gallery-title">Espaços de convivência e aprendizado.</h2>
+          <p>Conheça alguns ambientes da escola por meio das fotografias disponíveis.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <img src="imgs/patio.jpeg" alt="Pátio interno da escola com árvores e áreas de convivência" loading="lazy">
+            <figcaption>Pátio e convivência</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="imgs/quadra.jpeg" alt="Quadra coberta da escola, vista a partir do pátio" loading="lazy">
+            <figcaption>Quadra coberta</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="imgs/patio2.jpeg" alt="Área externa arborizada com mesas de convivência" loading="lazy">
+            <figcaption>Áreas ao ar livre</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="imgs/fora.jpeg" alt="Área externa da escola junto à entrada" loading="lazy">
+            <figcaption>Nosso espaço</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contato" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Estamos em Cerquilho</p>
+          <h2 id="contact-title">Será um prazer receber você.</h2>
+          <p class="contact-intro">Para informações sobre a escola, entre em contato pelos canais disponíveis ou visite nosso endereço.</p>
+        </div>
+        <div class="contact-details">
+          <div class="contact-detail">
+            <span>Endereço</span>
+            <address>Avenida Presidente Washington Luiz, 478<br>Centro · Cerquilho — SP<br>CEP 18520-039</address>
+          </div>
+          <div class="contact-detail">
+            <span>Telefone</span>
+            <a href="tel:+551532841030">(15) 3284-1030</a>
+          </div>
+          <div class="contact-detail">
+            <span>Instituição</span>
+            <p>Escola pública estadual<br>Governo do Estado de São Paulo</p>
+          </div>
+          <div class="contact-detail">
+            <span>Localização</span>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Presidente+Washington+Luiz%2C+478%2C+Cerquilho%2C+SP" target="_blank" rel="noopener noreferrer">Ver endereço no mapa ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>EE Presidente Arthur da Silva Bernardes · Cerquilho, SP</p>
+      <p>Uma história de educação desde 1958.</p>
+    </div>
+  </footer>
+</body>
+</html>
